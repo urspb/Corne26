@@ -7,8 +7,15 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/de.h>  // Add German layout bindings
 
+/ {
+    behaviors {
+        unicode_input: unicode_input {
+            compatible = "zmk,behavior-unicode";
+            #binding-cells = <1>;
+        };
+    };
+};
 
 
 / {
@@ -24,9 +31,9 @@
 
     display-name = "Base";
     bindings = <
-&kp TAB    &kp Q  &kp W        &kp E       &kp R        &kp T        &kp Y       &kp U        &kp I       &kp O    &kp P             &kp DE_U_UMLAUT
-&kp LCTRL  &kp A  &mt LCTRL S  &mt LALT D  &mt LGUI F   &kp G        &kp H       &mt LGUI J   &mt LALT K  &kp L    &kp DE_O_UMLAUT   &kp DE_A_UMLAUT
-&kp LSHFT  &kp Z  &kp X        &kp C       &kp V        &kp B        &kp N       &kp M        &kp COMMA   &kp DOT  &mt RSHIFT MINUS  &kp DE_SHARP_S
+&kp TAB    &kp Q  &kp W        &kp E       &kp R        &kp T        &kp Y       &kp U        &kp I       &kp O    &kp P                      &kp &unicode_input 0x00FC
+&kp LCTRL  &kp A  &mt LCTRL S  &mt LALT D  &mt LGUI F   &kp G        &kp H       &mt LGUI J   &mt LALT K  &kp L    &kp &unicode_input 0x00F6  &kp &unicode_input 0x00E4 
+&kp LSHFT  &kp Z  &kp X        &kp C       &kp V        &kp B        &kp N       &kp M        &kp COMMA   &kp DOT  &mt RSHIFT MINUS           &kp &unicode_input 0x00DF
                                &lt 1 ESC   &lt 3 SPACE  &lt 2 TAB    &lt 2 BSPC  &lt 3 ENTER  &lt 1 DEL
             >;
         };
