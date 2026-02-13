@@ -9,16 +9,6 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
-    behaviors {
-        unicode_input: unicode_input {
-            compatible = "zmk,behavior-unicode";
-            #binding-cells = <1>;
-        };
-    };
-};
-
-
-/ {
     keymap {
         compatible = "zmk,keymap";
 

@@ -1,0 +1,8 @@
+/ {
+    behaviors {
+        unicode_input: unicode_input {
+            compatible = "zmk,behavior-unicode";
+            #binding-cells = <1>;
+        };
+    };
+};
