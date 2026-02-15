@@ -26,7 +26,7 @@
             bindings = <
 &kp GRAVE            &kp Q                &kp W        &kp E       &kp R          &kp T        &kp MY_Z    &kp U        &kp I         &kp O       &kp P               &kp DE_U_UMLAUT
 &mt LSHIFT DE_Y      &kp A                &mt LCTRL S  &mt LALT D  &mt LGUI DE_F  &kp G        &kp H       &mt LGUI J   &mt LALT K    &kp L       &kp DE_O_UMLAUT     &kp DE_A_UMLAUT
-&mt LSHIFT DE_Y      &mt LSHIFT MY_Y      &kp X        &kp C       &kp V          &kp B        &kp N       &kp M        &kp DE_COMMA  &kp DE_DOT  &mt RSHFT DE_MINUS  &kp DE_SZ
+&mt LSHIFT DE_Y      &mt LSHIFT MY_Z      &kp X        &kp C       &kp V          &kp B        &kp N       &kp M        &kp DE_COMMA  &kp DE_DOT  &mt RSHFT DE_MINUS  &kp DE_SZ
                                           &lt 1 ESC   &lt 3 SPACE    &lt 2 TAB    &lt 2 BSPC  &lt 3 ENTER  &lt 1 DEL
             >;
         };
