@@ -22,9 +22,9 @@
 
             display-name = "Base";
             bindings = <
-&kp Z     &kp Q           &kp W        &kp E       &kp R          &kp T        &kp Z       &kp U        &kp I         &kp O       &kp P               &kp DE_U_UMLAUT
-&kp DE_Y  &kp A           &mt LCTRL S  &mt LALT D  &mt LGUI DE_F  &kp G        &kp H       &mt LGUI J   &mt LALT K    &kp L       &kp DE_O_UMLAUT     &kp DE_A_UMLAUT
-&kp DE_Y  &mt LSHFT DE_Y  &kp X        &kp C       &kp V          &kp B        &kp N       &kp M        &kp DE_COMMA  &kp DE_DOT  &mt RSHFT DE_MINUS  &kp DE_SZ
+&kp Z     &kp Q                &kp W        &kp E       &kp R          &kp T        &kp Z       &kp U        &kp I         &kp O       &kp P               &kp DE_U_UMLAUT
+&kp DE_Y  &kp A                &mt LCTRL S  &mt LALT D  &mt LGUI DE_F  &kp G        &kp H       &mt LGUI J   &mt LALT K    &kp L       &kp DE_O_UMLAUT     &kp DE_A_UMLAUT
+&kp DE_Y  &mt LEFT_SHIFT DE_Y  &kp X        &kp C       &kp V          &kp B        &kp N       &kp M        &kp DE_COMMA  &kp DE_DOT  &mt RSHFT DE_MINUS  &kp DE_SZ
                                        &lt 1 ESC   &lt 3 SPACE    &lt 2 TAB    &lt 2 BSPC  &lt 3 ENTER  &lt 1 DEL
             >;
         };
@@ -39,8 +39,8 @@
             display-name = "Lower";
             bindings = <
 &kp TAB     &kp N1        &kp N2        &kp N3        &kp N4        &kp N5          &kp N6    &kp N7    &kp N8    &kp N9     &kp N0  &kp BSPC
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT  &trans  &trans
-&kp LSHFT   &trans        &trans        &trans        &trans        &trans          &trans    &trans    &trans    &trans     &trans  &trans
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT  &trans  &mt LSHIFT DE_Y
+&kp LSHFT   &trans        &trans        &trans        &trans        &trans          &trans    &trans    &trans    &trans     &trans  &mt LEFT_SHIFT DE_Y
                                         &kp LGUI      &trans        &kp SPACE       &kp RET   &trans    &kp RALT
             >;
         };
@@ -61,13 +61,7 @@
             >;
         };
 
-        extra_1 { status = "reserved"; };
-
-        extra_2 { status = "reserved"; };
-
-        extra_3 { status = "reserved"; };
-
-        layer_6 {
+        bracket_layer {
             display-name = "Brackets";
             bindings = <
 &kp TAB    &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT    &kp CARET  &kp AMPS   &kp ASTERISK  &kp LPAR  &kp RPAR  &kp BSPC
