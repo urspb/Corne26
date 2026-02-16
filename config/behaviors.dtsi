@@ -1,10 +1,17 @@
-/*
+#include <dt-bindings/zmk/behaviors.h>
+
 / {
     behaviors {
-        unicode_input: unicode_input {
-            compatible = "zmk,behavior-unicode";
-            #binding-cells = <1>;
+#if ZMK_BEHAVIOR_OMIT(MT)
+        /omit-if-no-ref/
+#endif
+        mt: mod_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            bindings = <&kp>, <&kp>;
+            display-name = "Mod-Tap";
         };
     };
 };
-*/
